@@ -1,0 +1,8 @@
+
+{
+  "name": "TurnoSmart 3.0",
+  "description": "Sistema professionale per la gestione dei turni aziendali con ottimizzazione automatica, gestione riposi e bilanciamento del carico di lavoro.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
